@@ -13,7 +13,7 @@ class NewCommentPublisher:
     and publishing them to a message broker.
     """
 
-    def __init__(self, context: HNContext):
+    def __init__(self, context: HNContext) -> None:
         """
         Initialize the comment publisher with a context object.
 
