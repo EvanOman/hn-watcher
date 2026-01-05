@@ -54,9 +54,9 @@ service-status name="":
 service-logs name follow="false":
     @if [ "{{follow}}" = "true" ]; then ./bin/sysd logs {{name}} --follow; else ./bin/sysd logs {{name}}; fi
 
-# Setup HN watcher with new sysd tool
-setup-hn-watcher post_id="43858554":
-    ./bin/sysd add hn-watcher "python -m hn_watcher {{post_id}}" --schedule="*/15" --description="HN Comment Watcher for post {{post_id}}"
+# Setup HN watcher with new sysd tool (thread ID comes from hn_watcher.toml)
+setup-hn-watcher:
+    ./bin/sysd add hn-watcher "python -m hn_watcher" --schedule="*/15" --description="HN Comment Watcher"
 
 # Test sysd tool
 test-sysd:

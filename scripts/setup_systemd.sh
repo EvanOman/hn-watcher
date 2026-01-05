@@ -28,7 +28,7 @@ Description=Run ${SERVICE_NAME}
 User=${CURRENT_USER}
 Type=oneshot
 WorkingDirectory=${REPO_DIR}
-ExecStart=${SCRIPT_PATH} run -m hn_watcher 43858554 
+ExecStart=${SCRIPT_PATH} run -m hn_watcher
 EOF
 
 # Create systemd timer file
