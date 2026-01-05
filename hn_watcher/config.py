@@ -51,6 +51,7 @@ def load_config(config_path: str = "") -> Dict[str, Any]:
 
     # Default configuration
     default_config = {
+        "thread": {"id": None},
         "database": {"path": "hn_comments.db"},
         "rabbitmq": {
             "host": "localhost",
